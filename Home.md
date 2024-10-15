@@ -21,10 +21,6 @@ Welcome to the vivitrip wiki!
 
 ### Directory & File Name
 
-> Pascal case
-
-### Function
-
 > 함수 표현식 + 화살표 함수
 
 ```js
