@@ -2,7 +2,9 @@ Welcome to the vivitrip wiki!
 
 # Core Time
 
-> 월~금 14:00~18:00
+```js
+월~금 14:00~18:00
+```
 
 # Project Settings
 
