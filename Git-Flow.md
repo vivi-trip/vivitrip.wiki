@@ -25,6 +25,9 @@
   - `End Date`: 작업이 완료되거나 종료할 날짜입니다.
 - `Development`: **Create a branch** 텍스트 버튼을 이용하여 Branch 를 생성합니다. 아래 Branch 규칙을 따릅니다.
 
+
+<hr>
+
 # Branch
 
 ### Fixed Branch
