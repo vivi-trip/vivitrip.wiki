@@ -19,6 +19,40 @@ Welcome to the vivitrip wiki!
 
 # Naming Convention
 
+### Route & Components Directory & File Name
+
+> Pascal case
+
+### Function
+
+> 함수 표현식 + 화살표 함수
+
+```js
+// Component
+const Component = ({ ...props }) => {
+  ...
+}
+export default Component
+```
+
+```js
+// Custom Hook
+const useCustomHook = ({ ...args }) => {
+  ...
+}
+export default useCustomHook
+```
+
+```js
+// Utility Function
+const func = ({ ...args }) => {
+  ...
+}
+export default func
+```
+
+
+
 ### API method
 
 동사 | 명사 | 메서드 이름 | 요청 메시지 | 응답 메시지
@@ -32,7 +66,7 @@ Delete | Book | DeleteBook | DeleteBookRequest | google.protobuf.Empty
 
 [구글 이름 지정 규칙](https://cloud.google.com/apis/design/naming_convention?hl=ko)
 
-### File Name
+### Assets File Name
 
 > Snake case 적용
 
