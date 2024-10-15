@@ -1,6 +1,4 @@
 # Issue
-## Issue
-### Issue
 
 - [프로젝트](https://github.com/orgs/vivi-trip/projects/1) 에서 이슈를 생성합니다.
 
@@ -27,7 +25,7 @@
   - `End Date`: 작업이 완료되거나 종료할 날짜입니다.
 - `Development`: **Create a branch** 텍스트 버튼을 이용하여 Branch 를 생성합니다. 아래 Branch 규칙을 따릅니다.
 
-## Branch
+# Branch
 
 ### Fixed Branch
 - `main`: 배포용으로, 기능 개발 및 버그 픽스가 완료된 코드가 Merge 되는 Branch 입니다.
@@ -47,7 +45,7 @@
 - `rename/#{issue_number}`: 파일명, 폴더명 수정
 - `docs/#{issue_number}`: 문서 작성
 
-## Commit Message Convention
+# Commit Message Convention
 
 ```
 [{type}/#{issue_number}] {message}
@@ -58,7 +56,7 @@
 - ** 페이지 퍼블리싱
 - ** API 연결
 
-## Pull Request Convention
+# Pull Request Convention
 
 ### Title
 ```
@@ -67,7 +65,7 @@
 
 ### Description
 ```md
-# 세부 구현
+# 작업내용
 - 한 일 1
 - 한 일 2
 - 한 일 3
@@ -89,7 +87,7 @@
   - P5: 그냥 사소한 의견입니다 (Approve)
     > 작성자는 P5에 대해 아무런 의견을 달지 않고 무시해도 괜찮습니다.
 
-## Merge Strategy
+# Merge Strategy
 - Pull Request 를 통해 `Approve` 수가 **1개 이상**인 경우에 허용합니다. 
 - 커밋이 많은 경우 `Squash`, 커밋이 별로 없고, 각 커밋이 의미를 담고 있는 경우 `Rebase`를 기본 전략으로 합니다.
 - Target Branch 는 `dev` Branch 로 설정합니다.
