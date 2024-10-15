@@ -61,6 +61,6 @@
     > 작성자는 P5에 대해 아무런 의견을 달지 않고 무시해도 괜찮습니다.
 
 ## Merge Strategy
-- Pull Request 를 통해 `Approve` 수가 **2개 이상**인 경우에 허용합니다. 
+- Pull Request 를 통해 `Approve` 수가 **1개 이상**인 경우에 허용합니다. 
 - 커밋이 많은 경우 `Squash`, 커밋이 별로 없고, 각 커밋이 의미를 담고 있는 경우 `Rebase`를 기본 전략으로 합니다.
-- Target Branch 는 `main` 으로 설정합니다.
+- Target Branch 는 `dev` Branch 로 설정합니다.
