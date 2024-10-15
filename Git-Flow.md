@@ -25,7 +25,6 @@
   - `End Date`: 작업이 완료되거나 종료할 날짜입니다.
 - `Development`: **Create a branch** 텍스트 버튼을 이용하여 Branch 를 생성합니다. 아래 Branch 규칙을 따릅니다.
 
-
 <hr>
 
 # Branch
@@ -48,6 +47,8 @@
 - `rename/#{issue_number}`: 파일명, 폴더명 수정
 - `docs/#{issue_number}`: 문서 작성
 
+<hr>
+
 # Commit Message Convention
 
 ```
@@ -58,6 +59,8 @@
 - ** 기능구현
 - ** 페이지 퍼블리싱
 - ** API 연결
+
+<hr>
 
 # Pull Request Convention
 
@@ -89,6 +92,8 @@
     > 작성자는 P4에 대해서는 아무런 의견을 달지 않고 무시해도 괜찮습니다. 해당 의견을 반영하는 게 좋을지 고민해 보는 정도면 충분합니다.
   - P5: 그냥 사소한 의견입니다 (Approve)
     > 작성자는 P5에 대해 아무런 의견을 달지 않고 무시해도 괜찮습니다.
+
+<hr>
 
 # Merge Strategy
 - Pull Request 를 통해 `Approve` 수가 **1개 이상**인 경우에 허용합니다. 
