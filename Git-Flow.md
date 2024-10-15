@@ -1,3 +1,30 @@
+## Issue
+
+- [프로젝트](https://github.com/orgs/vivi-trip/projects/1) 에서 이슈를 생성합니다.
+
+### Title
+```
+{type}/{message}
+```
+
+### Description
+```md
+{피그마 캡쳐 이미지}
+
+> todo
+- [ ] 할 일 1
+- [ ] 할 일 2
+- [ ] 할 일 3
+```
+
+### Options
+- `Assignees`: 해당 이슈를 작업할 사람입니다.
+- `Projects`: 프로젝트 관련 정보입니다.
+  - `Priority`: 우선순위, 중요도에 따라 `P0` > `P1` > `P2` 를 적용합니다. 수가 낮을수록 중요도가 높습니다.
+  - `Start Date`: 작업을 시작할 날짜입니다.
+  - `End Date`: 작업이 완료되거나 종료할 날짜입니다.
+- `Development`: **Create a branch** 텍스트 버튼을 이용하여 Branch 를 생성합니다. 아래 Branch 규칙을 따릅니다.
+
 ## Branch
 
 ### Fixed Branch
