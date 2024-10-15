@@ -16,3 +16,24 @@ Welcome to the vivitrip wiki!
 - `ESLint`
 - `ESLint Airbnb`
 - `Prettier`
+
+# Naming Convention
+
+### API method
+동사 | 명사 | 메서드 이름 | 요청 메시지 | 응답 메시지
+-- | -- | -- | -- | --
+List | Book | ListBooks | ListBooksRequest | ListBooksResponse
+Get | Book | GetBook | GetBookRequest | Book
+Create | Book | CreateBook | CreateBookRequest | Book
+Update | Book | UpdateBook | UpdateBookRequest | Book
+Rename | Book | RenameBook | RenameBookRequest | RenameBookResponse
+Delete | Book | DeleteBook | DeleteBookRequest | google.protobuf.Empty
+
+
+
+### File Name
+> Snake case 적용
+```
+{type}_{name}_{qualifier}.{file}
+```
+[파일 이름 붙여주기](https://brunch.co.kr/@pizzakim/26)
