@@ -1,7 +1,6 @@
 # Issue
 
-> [프로젝트](https://github.com/orgs/vivi-trip/projects/1) 에서 이슈를 생성합니다.
-> 이슈는 작은 단위로 생성합니다!
+> [프로젝트](https://github.com/orgs/vivi-trip/projects/1) 에서 이슈를 생성합니다. 이슈는 작은 단위로 생성합니다!
 
 ### Title
 ```
